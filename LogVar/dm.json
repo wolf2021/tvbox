@@ -1,0 +1,21 @@
+{
+  "spider": "./danmu-spider-native.jar;md5;C495534FF0BB1AE40E43605A6D0F337C",
+  "lives": [],
+  "sites": [
+    {
+      "key": "弹幕",
+      "name": "弹幕(测试)",
+      "type": 3,
+      "api": "csp_SecureDanmu",
+      "index": 1,
+      "ext": {
+        "apiUrls": [
+"https://logvar.xxrmb.com:9443/654321|马牛逼",
+"https://dm.223521.xyz/6996|小窝",
+"http://localhost:9321|本地"
+        ],
+        "titleMappingsUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/goodcommunication/mydm/main/yins.json"
+      }
+    }
+  ]
+}
